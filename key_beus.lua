@@ -71,7 +71,7 @@ local Config = {
     },
 
     auth = {
-        keyFormat    = "^BEUS%-%u%u%u%u%-%u%u%u%u$",
+        keyFormat = "^BEUS%-[%u%d][%u%d][%u%d][%u%d]%-[%u%d][%u%d][%u%d][%u%d]$",
         rateLimit    = { max = 5, window = 60 },
         sessionCache = true,
     },
