@@ -6,9 +6,9 @@ local Config = {
     brand = {
         name            = "Beus Hub",
         version         = "2.6",
-        edition         = "Liquid Glass",
-        developer       = "[<>]",
-        consoleTitle    = "# Beus Hub Verification in progress",
+        edition         = "BETA",
+        developer       = "x2imissher",
+        consoleTitle    = "# Beus Hub Authentication",
         consoleSubtitle = "Premium Script | Allowed List 2.6",
     },
 
@@ -495,17 +495,17 @@ local Config = {
 
     loading = {
         duration = 5.5,
-        fpsLock  = 30,
+        fpsLock  = 1,
         fpsMax   = 9999,
     },
 
     consoleLines = {
-        { text = "Initializing secure client...",                    delay = 0.50, type = "muted" },
-        { text = "Server Testing...",                                delay = 0.60, type = "muted" },
-        { text = "Connected, Waiting for Access...",                 delay = 0.70, type = "info"  },
-        { text = "Key System 2.0 is currently being verified...",    delay = 0.80, type = "info"  },
-        { text = "Key being checked",                                delay = 0.60, type = "info"  },
-        { text = "Server-Side Authentication",                       delay = 0.75, type = "info"  },
+        { text = "Authentication System 2.6 [Active]",                    delay = 0.50, type = "muted" },
+        { text = "Device Optimization in Progress...",                                delay = 0.60, type = "muted" },
+        { text = "Loading Context Window [UI]",                 delay = 0.70, type = "info"  },
+        { text = "Access Key Verification in Progress...",    delay = 0.80, type = "info"  },
+        { text = "Download the necessary resources...",                                delay = 0.60, type = "info"  },
+        { text = "Connecting...",                       delay = 0.75, type = "info"  },
         { text = "Success...",                                       delay = 0.45, type = "green" },
     },
 
