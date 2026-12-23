@@ -53,7 +53,7 @@ local Config = {
     },
 
     keys = {
-        ["BEUS-AFTI-2061"] = { tier = "Free", label = "Free Edition", expires = nil },
+["BEUS-AFTI-2061"] = { tier = "Free", label = "Free Edition", expires = nil },
 ["BEUS-AIYP-0047"] = { tier = "Free", label = "Free Edition", expires = nil },
 ["BEUS-AMFK-1948"] = { tier = "Free", label = "Free Edition", expires = nil },
 ["BEUS-APND-2578"] = { tier = "Free", label = "Free Edition", expires = nil },
