@@ -45,8 +45,8 @@ local Config = {
     },
 
     routes = {
-        truev2   = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/truev2.lua",
-        mainfree = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/mainfree.lua",
+        truev2   = "https://github.com/kagenoukawai/script/raw/refs/heads/x2imissher/premium%20_beus.lua",
+        mainfree = "https://github.com/kagenoukawai/script/raw/refs/heads/x2imissher/free_loader.lua",
         pvp      = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/pvp.lua",
         aimbot   = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/aimbot.lua",
         kaitun   = "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/kaitun.lua",
