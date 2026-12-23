@@ -495,7 +495,7 @@ local Config = {
 
     loading = {
         duration = 5.5,
-        fpsLock  = 1,
+        fpsLock  = 30,
         fpsMax   = 9999,
     },
 
