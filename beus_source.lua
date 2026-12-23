@@ -40,8 +40,8 @@ local Config = {
     },
 
     links = {
-        getKey  = "https://discord.gg/beushub",
-        discord = "https://discord.gg/beushub",
+        getKey  = "https://kagenoukawai.github.io/getkey-beus-hub.cheat/",
+        discord = "https://discord.gg/hjfVZeStu",
     },
 
     routes = {
